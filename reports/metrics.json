@@ -1,0 +1,41 @@
+{
+  "merchants": 220,
+  "orders": 83503,
+  "payments": 83503,
+  "refunds": 5459,
+  "chargebacks": 544,
+  "merchant_week_rows": 3520,
+  "latest_week": 16,
+  "latest_week_alerts": 91,
+  "latest_week_tier_counts": {
+    "Monitor": 55,
+    "Freeze": 23,
+    "Hold Payout": 13
+  },
+  "drift_alerts_count": 5,
+  "drift_monitor_count": 0,
+  "rule_only_impact": {
+    "policy": "rule_only_tier",
+    "flagged_merchant_weeks": 281,
+    "true_positive_flags": 127,
+    "false_positive_flags": 154,
+    "precision_pct": 45.2,
+    "recall_pct": 58.8,
+    "loss_prevented_lakh": 14.86,
+    "fp_blocked_gmv_lakh": 215.54,
+    "fp_friction_cost_lakh": 5.39,
+    "net_benefit_lakh": 9.48
+  },
+  "hybrid_impact": {
+    "policy": "hybrid_tier",
+    "flagged_merchant_weeks": 328,
+    "true_positive_flags": 156,
+    "false_positive_flags": 172,
+    "precision_pct": 47.56,
+    "recall_pct": 72.22,
+    "loss_prevented_lakh": 14.86,
+    "fp_blocked_gmv_lakh": 242.5,
+    "fp_friction_cost_lakh": 6.06,
+    "net_benefit_lakh": 8.8
+  }
+}
