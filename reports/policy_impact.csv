@@ -1,0 +1,3 @@
+policy,flagged_merchant_weeks,true_positive_flags,false_positive_flags,precision_pct,recall_pct,loss_prevented_lakh,fp_blocked_gmv_lakh,fp_friction_cost_lakh,net_benefit_lakh
+rule_only_tier,281,127,154,45.2,58.8,14.86,215.54,5.39,9.48
+hybrid_tier,328,156,172,47.56,72.22,14.86,242.5,6.06,8.8
